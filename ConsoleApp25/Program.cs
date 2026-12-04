@@ -24,22 +24,39 @@
 
 //        Console.WriteLine(shelfCopies[1, 0]);
 //    }
-}
+//}
 #endregion
 #region   question 3
 //Write a method called PrintWelcomeMessage that takes no parameters and prints "Welcome to the Library!".Call it from Main. 
+//using System;
+
+//class Program
+//{
+//    static void PrintWelcomeMessage()
+//    {
+//        Console.WriteLine("Welcome to the Library!");
+//    }
+
+//    static void Main()
+//    {
+//        PrintWelcomeMessage();
+//    }
+//}
+#endregion
+#region question 4
+//Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code
 using System;
 
 class Program
 {
-    static void PrintWelcomeMessage()
+    static void PrintBookTitle(string title)
     {
-        Console.WriteLine("Welcome to the Library!");
+        Console.WriteLine("Book title: " + title);
     }
 
     static void Main()
     {
-        PrintWelcomeMessage();
+        PrintBookTitle("Clean Code");
     }
 }
 #endregion
