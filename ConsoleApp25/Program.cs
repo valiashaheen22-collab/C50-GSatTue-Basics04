@@ -179,6 +179,26 @@
 #endregion
 #region question 10
 //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call it once with only a title, and once passing both a title and pages. 
+//using System;
+
+//class Program
+//{
+//    static void PrintBookInfo(string title, int pages = 300)
+//    {
+//        Console.WriteLine("Book Title: " + title);
+//        Console.WriteLine("Pages: " + pages);
+//    }
+
+//    static void Main()
+//    {
+//        PrintBookInfo("Clean Code");
+
+//        PrintBookInfo("Harry Potter", 500);
+//    }
+//}
+#endregion
+#region question 11
+//Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title
 using System;
 
 class Program
@@ -191,9 +211,7 @@ class Program
 
     static void Main()
     {
-        PrintBookInfo("Clean Code");
-
-        PrintBookInfo("Harry Potter", 500);
+        PrintBookInfo(pages: 500, title: "Clean Code");
     }
 }
 #endregion
