@@ -45,18 +45,40 @@
 #endregion
 #region question 4
 //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code
+//using System;
+
+//class Program
+//{
+//    static void PrintBookTitle(string title)
+//    {
+//        Console.WriteLine("Book title: " + title);
+//    }
+
+//    static void Main()
+//    {
+//        PrintBookTitle("Clean Code");
+//    }
+//}
+#endregion
+#region question 5
+//Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward. What do you expect to see, and why?
 using System;
 
 class Program
 {
-    static void PrintBookTitle(string title)
+    static void AddBonusPages(int pages)
     {
-        Console.WriteLine("Book title: " + title);
+        pages = pages + 50;
     }
 
     static void Main()
     {
-        PrintBookTitle("Clean Code");
+        int pages = 400;
+
+        AddBonusPages(pages);
+
+        Console.WriteLine(pages);
     }
 }
+//Reason: The int parameter is passed by value so the method receives a copy of the original value adding 50 changes only the local copy not the original variable in main
 #endregion
