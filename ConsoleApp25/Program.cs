@@ -84,23 +84,44 @@
 #endregion
 #region question 6
 //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect to see, and why?
+//using System;
+
+//class Program
+//{
+//    static void ApplyDiscount(double[] prices)
+//    {
+//        prices[0] = prices[0] - 5;
+//    }
+
+//    static void Main()
+//    {
+//        double[] prices = { 25.5, 40.0 };
+
+//        ApplyDiscount(prices);
+
+//        Console.WriteLine(prices[0]);
+//    }
+//}
+//Reason: when we pass the array to a method both the original variable and the parameter refer to the same array so changing prices 0 inside the method also changes it in main
+#endregion
+#region question 7
+//Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call it and print pages afterward. How is the result different from question 5?
 using System;
 
 class Program
 {
-    static void ApplyDiscount(double[] prices)
+    static void AddBonusPagesByRef(ref int pages)
     {
-        prices[0] = prices[0] - 5;
+        pages = pages + 50;
     }
 
     static void Main()
     {
-        double[] prices = { 25.5, 40.0 };
+        int pages = 400;
 
-        ApplyDiscount(prices);
+        AddBonusPagesByRef(ref pages);
 
-        Console.WriteLine(prices[0]);
+        Console.WriteLine(pages);
     }
 }
-//Reason: when we pass the array to a method both the original variable and the parameter refer to the same array so changing prices 0 inside the method also changes it in main
 #endregion
