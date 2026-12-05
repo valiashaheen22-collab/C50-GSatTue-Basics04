@@ -127,22 +127,53 @@
 #endregion
 #region question 8
 //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length afterward
+//using System;
+
+//class Program
+//{
+//    static void ReplaceArray(ref double[] prices)
+//    {
+//        prices = new double[] { 10.0, 12.5, 15.0 };
+//    }
+
+//    static void Main()
+//    {
+//        double[] prices = { 25.5, 40.0 };
+
+//        ReplaceArray(ref prices);
+
+//        Console.WriteLine(prices.Length);
+//    }
+//}
+#endregion
+#region question 9
+//Write a method bool TryGetPrice(string title, out double price) that returns true and sets price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0. Call it
 using System;
 
 class Program
 {
-    static void ReplaceArray(ref double[] prices)
+    static bool TryGetPrice(string title, out double price)
     {
-        prices = new double[] { 10.0, 12.5, 15.0 };
+        if (title == "Clean Code")
+        {
+            price = 25.5;
+            return true;
+        }
+        else
+        {
+            price = 0;
+            return false;
+        }
     }
 
     static void Main()
     {
-        double[] prices = { 25.5, 40.0 };
+        double price;
 
-        ReplaceArray(ref prices);
+        bool result = TryGetPrice("Clean Code", out price);
 
-        Console.WriteLine(prices.Length);
+        Console.WriteLine(result);
+        Console.WriteLine(price);
     }
 }
 #endregion
