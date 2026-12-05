@@ -62,23 +62,45 @@
 #endregion
 #region question 5
 //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward. What do you expect to see, and why?
+//using System;
+
+//class Program
+//{
+//    static void AddBonusPages(int pages)
+//    {
+//        pages = pages + 50;
+//    }
+
+//    static void Main()
+//    {
+//        int pages = 400;
+
+//        AddBonusPages(pages);
+
+//        Console.WriteLine(pages);
+//    }
+//}
+//Reason: The int parameter is passed by value so the method receives a copy of the original value adding 50 changes only the local copy not the original variable in main
+#endregion
+#region question 6
+//Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect to see, and why?
 using System;
 
 class Program
 {
-    static void AddBonusPages(int pages)
+    static void ApplyDiscount(double[] prices)
     {
-        pages = pages + 50;
+        prices[0] = prices[0] - 5;
     }
 
     static void Main()
     {
-        int pages = 400;
+        double[] prices = { 25.5, 40.0 };
 
-        AddBonusPages(pages);
+        ApplyDiscount(prices);
 
-        Console.WriteLine(pages);
+        Console.WriteLine(prices[0]);
     }
 }
-//Reason: The int parameter is passed by value so the method receives a copy of the original value adding 50 changes only the local copy not the original variable in main
+//Reason: when we pass the array to a method both the original variable and the parameter refer to the same array so changing prices 0 inside the method also changes it in main
 #endregion
