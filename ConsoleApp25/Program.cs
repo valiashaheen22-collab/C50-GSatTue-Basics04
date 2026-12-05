@@ -106,22 +106,43 @@
 #endregion
 #region question 7
 //Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call it and print pages afterward. How is the result different from question 5?
+//using System;
+
+//class Program
+//{
+//    static void AddBonusPagesByRef(ref int pages)
+//    {
+//        pages = pages + 50;
+//    }
+
+//    static void Main()
+//    {
+//        int pages = 400;
+
+//        AddBonusPagesByRef(ref pages);
+
+//        Console.WriteLine(pages);
+//    }
+//}
+#endregion
+#region question 8
+//Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length afterward
 using System;
 
 class Program
 {
-    static void AddBonusPagesByRef(ref int pages)
+    static void ReplaceArray(ref double[] prices)
     {
-        pages = pages + 50;
+        prices = new double[] { 10.0, 12.5, 15.0 };
     }
 
     static void Main()
     {
-        int pages = 400;
+        double[] prices = { 25.5, 40.0 };
 
-        AddBonusPagesByRef(ref pages);
+        ReplaceArray(ref prices);
 
-        Console.WriteLine(pages);
+        Console.WriteLine(prices.Length);
     }
 }
 #endregion
